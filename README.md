@@ -7504,3 +7504,2127 @@ Deutsch
 Français
 Español
 日本語
+
+Skip to content
+Products
+
+
+
+
+
+
+
+
+Solutions
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Resources
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+
+
+
+
+
+
+
+Pricing
+Go-to visual communication tools
+TechSmith Products & Plans
+Discover the perfect solution for your needs, whether you’re new, expanding, or seeking a more powerful plan. Our industry-leading screen capture, recording, and editing software is designed to empower you every step of the way.
+Filterby product
+(Showing all options)
+
+Clear Filters
+
+Snagit
+Camtasia
+Camtasia Audiate
+Screencast
+Snagit Assets (Pro features)
+Camtasia Assets (Pro Features)
+Camtasia Pro
+$599.00
+
+Per year
+
+Billed yearly
+
+Scale your video creation with AI avatars, script and audio translation, audio and avatar dubbing, 100M+ assets, and unlimited sharing via Screencast Pro.
+
+Buy Now
+Learn More
+Camtasia
+Snagit
+Camtasia Audiate
+Camtasia Create
+$249.00
+
+Per year
+
+Billed yearly
+
+Speed up your video creation with advanced features like text-based video editing, AI-generated scripts, audio cleanup, and 200+ AI-generated voices.
+
+Buy Now
+Learn More
+Camtasia
+Snagit
+Camtasia Audiate
+Camtasia Essentials
+$179.88
+
+Per year
+
+Billed yearly
+
+Jumpstart your video creation with Camtasia’s easy editor, multi-source recording, professional-grade audio and video effects, and text-based editing workflow.
+
+Buy Now
+Learn More
+Camtasia
+Snagit
+Camtasia Starter
+$39.00
+
+Per year
+
+Billed yearly
+
+Capture more advanced image capture, unlimited video recording, 25 Screencast video uploads, and access to Camtasia Editor with watermarked exports.
+
+Buy Now
+Learn More
+Snagit
+Snagit
+$39.00
+
+Per year
+
+Billed yearly
+
+Perfect for all communication and documentation needs. Snagit offers easy screen capture and recording, along with powerful editing tools, one-click sharing to speed up and simplify the creation process.
+
+Buy Now
+Learn More
+Camtasia Audiate
+Camtasia Audiate
+$199.99
+
+Per year
+
+Billed yearly
+
+Generate scripts, voices, and avatars with AI, plus use other AI-powered tools like text-to-speech, text-based editing, translation, and audio improvement tools to make video and audio editing faster and easier.
+
+Buy Now
+Learn More
+Screencast
+Screencast Pro
+$99.99
+
+Per year
+
+Billed yearly
+
+Share unlimited screenshots and videos with Screencast. Leave time-stamped comments and reactions, add AI-generated captions, titles and descriptions, and boost collaboration with teams and collections.
+
+Buy Now
+Learn More
+Camtasia Assets (Pro Features)
+Assets for Camtasia
+$199.99
+
+Per year
+
+Billed yearly
+
+Create a more compelling story with 100M+ premium video, audio, and image assets, plus customizable templates, titles, and lower-thirds to elevate your video.
+
+Buy Now
+Learn More
+Snagit Assets (Pro features)
+Assets for Snagit
+$49.99
+
+Per year
+
+Billed yearly
+
+Find the perfect assets for any project with access to 100M+ premium images, exclusive stamps, themes, and templates.
+
+Buy Now
+Learn More
+FAQ
+Still can’t find what you need? Contact us and we’ll help you out.
+
+Do you offer volume discounts?
+Volume discounts are available starting at five licenses or more for Camtasia and Snagit.  The more licenses you buy, the higher the discount.  Volume discounts are not available for individual subscription licenses.  Find out more about Camtasia volume discounts or Snagit volume discounts.
+
+What is your refund policy?
+If, for any reason, the software you receive does not meet your expectations, you may return it to us within 14 days of the date of purchase for a refund of the product price.
+
+Can I cancel at any time?
+Yes, you can cancel your subscription from your TechSmith account.
+
+Where can I find older versions of the products I already own?
+If you are looking to download an older version of Camtasia or Snagit you can access those older version downloads here.
+
+Can I shift a subscription from one payment method to another?
+Yes, you can shift your subscription from credit card to purchase order and vice versa. For more information contact our sales team.
+
+Products
+Snagit
+Camtasia
+Assets for Camtasia
+Assets for Snagit
+Screencast
+Audiate
+Jing
+Solutions
+Employee Training
+Customer Education
+Higher Education
+Enterprise
+Screen Recorders
+Support
+Find Software Key
+Tutorials
+Help Center
+Send Feedback
+Email Preferences
+Webinars
+Resources
+Blog
+TechSmith Academy
+Customer Stories
+Press Room
+Partners
+Research
+About
+About Us
+Contact Us
+Careers
+Store
+Find a Reseller
+Online Store FAQ
+Payment Options
+Return Policy
+Privacy Trust Center Contact Sitemap
+© 1995 - 2026, TechSmith Corporation, All Rights Reserved.
+
+English
+Deutsch
+Français
+Español
+日本語
+
+
+Skip to content
+Products
+
+
+
+
+
+
+
+
+Solutions
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Resources
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+
+
+
+
+
+
+
+Pricing
+Go-to visual communication tools
+TechSmith Products & Plans
+Discover the perfect solution for your needs, whether you’re new, expanding, or seeking a more powerful plan. Our industry-leading screen capture, recording, and editing software is designed to empower you every step of the way.
+Filterby product
+(Showing all options)
+
+Clear Filters
+
+Camtasia
+Camtasia
+$198.00
+
+Per year
+
+Billed yearly
+
+Jumpstart your video creation with Camtasia’s easy-to-use editor, multi-source video and audio recording, and rich library of free effects and templates.
+
+Buy Now
+Learn More
+Snagit
+Snagit
+$48.00
+
+Per year
+
+Billed yearly
+
+Perfect for all communication and documentation needs. Snagit offers easy screen capture and recording, along with powerful editing tools, one-click sharing to speed up and simplify the creation process.
+
+Buy Now
+Learn More
+Camtasia Audiate
+Camtasia Audiate
+$199.99
+
+Per year
+
+Billed yearly
+
+Generate scripts, voices, and avatars with AI, plus use other AI-powered tools like text-to-speech, text-based editing, translation, and audio improvement tools to make video and audio editing faster and easier.
+
+Buy Now
+Learn More
+Screencast
+Screencast Pro
+$99.99
+
+Per year
+
+Billed yearly
+
+Share unlimited screenshots and videos with Screencast. Leave time-stamped comments and reactions, add AI-generated captions, titles and descriptions, and boost collaboration with teams and collections.
+
+Buy Now
+Learn More
+Camtasia Assets (Pro Features)
+Assets for Camtasia
+$199.99
+
+Per year
+
+Billed yearly
+
+Create a more compelling story with 100M+ premium video, audio, and image assets, plus customizable templates, titles, and lower-thirds to elevate your video.
+
+Buy Now
+Learn More
+Snagit Assets (Pro features)
+Assets for Snagit
+$49.99
+
+Per year
+
+Billed yearly
+
+Find the perfect assets for any project with access to 100M+ premium images, exclusive stamps, themes, and templates.
+
+Buy Now
+Learn More
+FAQ
+Still can’t find what you need? Contact us and we’ll help you out.
+
+Do you offer volume discounts?
+Volume discounts are available starting at five licenses or more for Camtasia and Snagit.  The more licenses you buy, the higher the discount.  Volume discounts are not available for individual subscription licenses.  Find out more about Camtasia volume discounts or Snagit volume discounts.
+
+What is your refund policy?
+If, for any reason, the software you receive does not meet your expectations, you may return it to us within 14 days of the date of purchase for a refund of the product price.
+
+Can I cancel at any time?
+Yes, you can cancel your subscription from your TechSmith account.
+
+Where can I find older versions of the products I already own?
+If you are looking to download an older version of Camtasia or Snagit you can access those older version downloads here.
+
+Can I shift a subscription from one payment method to another?
+Yes, you can shift your subscription from credit card to purchase order and vice versa. For more information contact our sales team.
+
+Products
+Snagit
+Camtasia
+Assets for Camtasia
+Assets for Snagit
+Screencast
+Audiate
+Jing
+Solutions
+Employee Training
+Customer Education
+Higher Education
+Enterprise
+Screen Recorders
+Support
+Find Software Key
+Tutorials
+Help Center
+Send Feedback
+Email Preferences
+Webinars
+Resources
+Blog
+TechSmith Academy
+Customer Stories
+Press Room
+Partners
+Research
+About
+About Us
+Contact Us
+Careers
+Store
+Find a Reseller
+Online Store FAQ
+Payment Options
+Return Policy
+Privacy Trust Center Contact Sitemap
+© 1995 - 2026, TechSmith Corporation, All Rights Reserved.
+
+English
+Deutsch
+Français
+Español
+日本語
+
+
+Skip to content
+Products
+
+
+
+
+
+
+
+
+Solutions
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Resources
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+
+
+
+
+
+
+
+Pricing
+Go-to visual communication tools
+TechSmith Products & Plans
+Discover the perfect solution for your needs, whether you’re new, expanding, or seeking a more powerful plan. Our industry-leading screen capture, recording, and editing software is designed to empower you every step of the way.
+Filterby product
+(Showing all options)
+
+Clear Filters
+
+Snagit
+Snagit
+$39.36
+
+Per year
+
+Billed yearly
+
+Perfect for all communication and documentation needs. Snagit offers easy screen capture and recording, along with powerful editing tools, one-click sharing to speed up and simplify the creation process.
+
+Buy Now
+Learn More
+Camtasia
+Camtasia
+$162.36
+
+Per year
+
+Billed yearly
+
+Jumpstart your video creation with Camtasia’s easy-to-use editor, multi-source recording, and free effects and templates. This education discount offers our business license at a reduced rate for students and educators.
+
+Buy Now
+Learn More
+Camtasia Audiate
+Camtasia Audiate
+$199.99
+
+Per year
+
+Billed yearly
+
+Generate scripts, voices, and avatars with AI, plus use other AI-powered tools like text-to-speech, text-based editing, translation, and audio improvement tools to make video and audio editing faster and easier.
+
+Buy Now
+Learn More
+Snagit
+Snagit Student Offer
+$20
+
+Per year
+
+Billed yearly
+
+Snagit makes it easy to capture, organize, and share information so you can confidently tackle every assignment. This discount is for students only through Student Beans. US, CAN, UK Only.
+
+Special terms apply.
+
+Log in to Student Beans
+Camtasia
+Camtasia Student Offer
+$45
+
+Per year
+
+Billed yearly
+
+Camtasia makes it easy to record, edit, and share high-quality videos so you can elevate every assignment. This discount is for students only through Student Beans. US, CAN, UK Only.
+
+Special terms apply.
+
+Log in to Student Beans
+FAQ
+Still can’t find what you need? Contact us and we’ll help you out.
+
+Do you offer volume discounts?
+Volume discounts are available starting at five licenses or more for Camtasia and Snagit.  The more licenses you buy, the higher the discount.  Volume discounts are not available for individual subscription licenses.  Find out more about Camtasia volume discounts or Snagit volume discounts.
+
+What is your refund policy?
+If, for any reason, the software you receive does not meet your expectations, you may return it to us within 14 days of the date of purchase for a refund of the product price.
+
+Can I cancel at any time?
+Yes, you can cancel your subscription from your TechSmith account.
+
+Where can I find older versions of the products I already own?
+If you are looking to download an older version of Camtasia or Snagit you can access those older version downloads here.
+
+Can I shift a subscription from one payment method to another?
+Yes, you can shift your subscription from credit card to purchase order and vice versa. For more information contact our sales team.
+
+Products
+Snagit
+Camtasia
+Assets for Camtasia
+Assets for Snagit
+Screencast
+Audiate
+Jing
+Solutions
+Employee Training
+Customer Education
+Higher Education
+Enterprise
+Screen Recorders
+Support
+Find Software Key
+Tutorials
+Help Center
+Send Feedback
+Email Preferences
+Webinars
+Resources
+Blog
+TechSmith Academy
+Customer Stories
+Press Room
+Partners
+Research
+About
+About Us
+Contact Us
+Careers
+Store
+Find a Reseller
+Online Store FAQ
+Payment Options
+Return Policy
+Privacy Trust Center Contact Sitemap
+© 1995 - 2026, TechSmith Corporation, All Rights Reserved.
+
+English
+Deutsch
+Français
+Español
+日本語
+
+
+Skip to Content
+Return to TechSmith home page
+Product
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Features
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Resources
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+What's New
+Pricing
+Camtasia Suite Pricing
+Create better communication and training with the Camtasia Suite of products.
+Camtasia individual plans arenon-transferable
+Individuals
+Teams & Business
+Education
+Starter
+For advanced screen capture
+$39.00
+per year
+billed yearly
+Includes:
+AI FEATURES
+
+Blur and redact images
+
+SOP and guide creation
+
+Background noise removal
+
+Webcam background removal
+IMAGE
+Capture full-screen, window, region, panoramic, and steps
+Advanced screenshot editing
+VIDEO
+Unlimited 4k/60fps recordings
+Animated GIF maker
+PRODUCTS INCLUDED
+
+Camtasia Editor (watermarked)
+
+Camtasia Snagit
+Essentials
+For video and audio editing
+$179.88
+per year
+billed yearly
+Everything in Starter, plus:
+AI FEATURES
+
+Text-based video editing
+
+Automatic filler word removal
+
+Speech-to-text transcription
+
+Unlimited caption generation
+VIDEO
+Editable multitrack recording
+Cursor effects and path editing
+Animations and Transitions
+Quizzes and SCORM export
+AUDIO
+Studio-quality audio effects
+PRODUCTS INCLUDED
+
+Camtasia Editor
+
+Camtasia Audiate
+
+Camtasia Snagit
+Best Option
+Create
+For AI video creation
+$249.00
+per year
+billed yearly
+Everything in Essentials, plus:
+AI FEATURES
+
+Generate scripts from prompts
+
+Improve scripts with AI
+
+Voiceover generation
+
+200+ voiceover options
+
+Customize voiceover mood, speed, and accent
+
+Multi-language support
+AUDIO
+Mix and match voices within a project
+Import scripts
+PRODUCTS INCLUDED
+
+Camtasia Editor
+
+Camtasia Audiate
+
+Camtasia Snagit
+Pro
+For scaled video production
+$599.00
+per year
+billed yearly
+Everything in Create, plus:
+AI FEATURES
+
+Avatar generation
+
+49 unique avatar styles
+
+Transcript generation
+
+Script translation
+
+Audio dubbing
+
+Image generation
+
+Video titles, chapters and description generation
+ASSETS
+100 million+ premium royalty-free stock assets
+Customizable brand assets
+SHARING
+Share unlimited videos
+PRODUCTS INCLUDED
+
+Camtasia Editor
+
+Camtasia Audiate
+
+Camtasia Snagit
+
+Screencast
+
+Assets for Camtasia
+
+Assets for Snagit
+Compare All Features Compare All Features
+Included with all plans
+View System Requirements
+Supports macOs
+MacOS 14+ compatibility
+Supports Windows
+Windows 10 & 11 compatibility
+live chat support
+Live chat support
+money-back guarantee
+14 day money-back guarantee
+Up to 25 videos on ScreencastUp to 25 videos on Screencast
+Privately host up to 25 videos on Screencast and get timestamped comments and reactions.
+Camtasia AssetsSnagit AssetsStarter Assets
+Access a starter library of royalty-free videos, music, images, and sound effects to enhance your projects.
+Camtasia Online accessCamtasia Online Access
+Access to the browser-based tool for creating and sharing videos in 1080p, with simple editing and collaboration features.
+Get Camtasia for your Team
+You can get the whole package for your whole team
+A member of our sales team can create a package designed just for you.
+TRUSTED BY TEAMS AT
+Apple inc., Microsoft, Google, Chase, LinkedIn
+Compare all Features
+A complete breakdown of every feature, tool, and benefit included with each Camtasia plan. Find the perfect fit for your video projects.
+Camtasia Editor Camtasia Editor	Starter	Essentials	Create	Pro
+Screen recording
+watermarked	Screen recording is an included feature in Essentials	Screen recording is an included feature in Create	Screen recording is an included feature in Pro
+Camera recording
+watermarked	Camera recording is an included feature in Essentials	Camera recording is an included feature in Create	Camera recording is an included feature in Pro
+Audio recording
+watermarked	Audio recording is an included feature in Essentials	Audio recording is an included feature in Create	Audio recording is an included feature in Pro
+System audio recording
+watermarked	System audio recording is an included feature in Essentials	System audio recording is an included feature in Create	System audio recording is an included feature in Pro
+Waveform and keyframe editing
+watermarked	Waveform and keyframe editing is an included feature in Essentials	Waveform and keyframe editing is an included feature in Create	Waveform and keyframe editing is an included feature in Pro
+Cursor smoothing, clicks, and keystroke editing
+watermarked	Cursor smoothing, clicks, and keystroke editing is an included feature in Essentials	Cursor smoothing, clicks, and keystroke editing is an included feature in Create	Cursor smoothing, clicks, and keystroke editing is an included feature in Pro
+Cursor animation
+watermarked	Cursor animation is an included feature in Essentials	Cursor animation is an included feature in Create	Cursor animation is an included feature in Pro
+Custom themes
+watermarked	Custom themes is an included feature in Essentials	Custom themes is an included feature in Create	Custom themes is an included feature in Pro
+Non-linear multitrack editing
+watermarked	Non-linear multitrack editing is an included feature in Essentials	Non-linear multitrack editing is an included feature in Create	Non-linear multitrack editing is an included feature in Pro
+Filters, transitions, and visual effects
+watermarked	Filters, transitions, and visual effects is an included feature in Essentials	Filters, transitions, and visual effects is an included feature in Create	Filters, transitions, and visual effects is an included feature in Pro
+Zoom and pan
+watermarked	Zoom and pan is an included feature in Essentials	Zoom and pan is an included feature in Create	Zoom and pan is an included feature in Pro
+PowerPoint importing
+watermarked	PowerPoint importing is an included feature in Essentials	PowerPoint importing is an included feature in Create	PowerPoint importing is an included feature in Pro
+Quick layout options
+watermarked	Quick layout options is an included feature in Essentials	Quick layout options is an included feature in Create	Quick layout options is an included feature in Pro
+Text animation
+watermarked	Text animation is an included feature in Essentials	Text animation is an included feature in Create	Text animation is an included feature in Pro
+Brand standard logos, fonts, colors
+watermarked	Brand standard logos, fonts, colors is an included feature in Essentials	Brand standard logos, fonts, colors is an included feature in Create	Brand standard logos, fonts, colors is an included feature in Pro
+Video background removal
+watermarked	Video background removal is an included feature in Essentials	Video background removal is an included feature in Create	Video background removal is an included feature in Pro
+Background noise removal
+watermarked	Background noise removal is an included feature in Essentials	Background noise removal is an included feature in Create	Background noise removal is an included feature in Pro
+Dynamic captioning
+watermarked	Dynamic captioning is an included feature in Essentials	Dynamic captioning is an included feature in Create	Dynamic captioning is an included feature in Pro
+Closed captioning (ADA compliant)
+watermarked	Closed captioning (ADA compliant) is an included feature in Essentials	Closed captioning (ADA compliant) is an included feature in Create	Closed captioning (ADA compliant) is an included feature in Pro
+Subtitling
+watermarked	Subtitling is an included feature in Essentials	Subtitling is an included feature in Create	Subtitling is an included feature in Pro
+Export captions
+watermarked	Export captions is an included feature in Essentials	Export captions is an included feature in Create	Export captions is an included feature in Pro
+Quizzes and SCORM
+watermarked	Quizzes and SCORM is an included feature in Essentials	Quizzes and SCORM is an included feature in Create	Quizzes and SCORM is an included feature in Pro
+Watermark-free exports
+Watermark-free exports is not an included feature in Starter	Watermark-free exports is an included feature in Essentials	Watermark-free exports is an included feature in Create	Watermark-free exports is an included feature in Pro
+Camtasia Audiate Camtasia Audiate	Starter	Essentials	Create	Pro
+Multi-language support
+Multi-language support is not an included feature in Starter	Multi-language support is an included feature in Essentials	Multi-language support is an included feature in Create	Multi-language support is an included feature in Pro
+Advanced audio effects
+Advanced audio effects is not an included feature in Starter	Advanced audio effects is an included feature in Essentials	Advanced audio effects is an included feature in Create	Advanced audio effects is an included feature in Pro
+Speech-to-text transcription
+Speech-to-text transcription is not an included feature in Starter	Speech-to-text transcription is an included feature in Essentials	Speech-to-text transcription is an included feature in Create	Speech-to-text transcription is an included feature in Pro
+Text-based video editing
+Text-based video editing is not an included feature in Starter	Text-based video editing is an included feature in Essentials	Text-based video editing is an included feature in Create	Text-based video editing is an included feature in Pro
+Filler word and hesitation removal
+Filler word and hesitation removal is not an included feature in Starter	Filler word and hesitation removal is an included feature in Essentials	Filler word and hesitation removal is an included feature in Create	Filler word and hesitation removal is an included feature in Pro
+Script generation
+Script generation is not an included feature in Starter	Script generation is not an included feature in Essentials	Script generation is an included feature in Create	Script generation is an included feature in Pro
+Improve scripts
+Improve scripts is not an included feature in Starter	Improve scripts is not an included feature in Essentials	Improve scripts is an included feature in Create	Improve scripts is an included feature in Pro
+Import scripts
+Import scripts is not an included feature in Starter	Import scripts is not an included feature in Essentials	Import scripts is an included feature in Create	Import scripts is an included feature in Pro
+Voiceover generation
+Voiceover generation is not an included feature in Starter	Voiceover generation is not an included feature in Essentials	Voiceover generation is an included feature in Create	Voiceover generation is an included feature in Pro
+Script translation
+Script translation is not an included feature in Starter	Script translation is not an included feature in Essentials	Script translation is not an included feature in Create	Script translation is an included feature in Pro
+Audio dubbing
+Audio dubbing is not an included feature in Starter	Audio dubbing is not an included feature in Essentials	Audio dubbing is not an included feature in Create	Audio dubbing is an included feature in Pro
+Stock avatars
+Stock avatars is not an included feature in Starter	Stock avatars is not an included feature in Essentials	Stock avatars is not an included feature in Create	Stock avatars is an included feature in Pro
+Camtasia Snagit Camtasia Snagit	Starter	Essentials	Create	Pro
+Screen recording
+Screen recording is an included feature in Starter	Screen recording is an included feature in Essentials	Screen recording is an included feature in Create	Screen recording is an included feature in Pro
+Image capture
+Image capture is an included feature in Starter	Image capture is an included feature in Essentials	Image capture is an included feature in Create	Image capture is an included feature in Pro
+Camera recording
+Camera recording is an included feature in Starter	Camera recording is an included feature in Essentials	Camera recording is an included feature in Create	Camera recording is an included feature in Pro
+Audio recording
+Audio recording is an included feature in Starter	Audio recording is an included feature in Essentials	Audio recording is an included feature in Create	Audio recording is an included feature in Pro
+System audio recording
+System audio recording is an included feature in Starter	System audio recording is an included feature in Essentials	System audio recording is an included feature in Create	System audio recording is an included feature in Pro
+Video length
+Video length is an included feature in Starter	Video length is an included feature in Essentials	Video length is an included feature in Create	Video length is an included feature in Pro
+Picture-in-Picture
+Picture-in-Picture is an included feature in Starter	Picture-in-Picture is an included feature in Essentials	Picture-in-Picture is an included feature in Create	Picture-in-Picture is an included feature in Pro
+Background noise removal
+Background noise removal is an included feature in Starter	Background noise removal is an included feature in Essentials	Background noise removal is an included feature in Create	Background noise removal is an included feature in Pro
+Media library
+Media library is an included feature in Starter	Media library is an included feature in Essentials	Media library is an included feature in Create	Media library is an included feature in Pro
+Live drawing
+Live drawing is an included feature in Starter	Live drawing is an included feature in Essentials	Live drawing is an included feature in Create	Live drawing is an included feature in Pro
+Cursor highlight and click animation
+Cursor highlight and click animation is an included feature in Starter	Cursor highlight and click animation is an included feature in Essentials	Cursor highlight and click animation is an included feature in Create	Cursor highlight and click animation is an included feature in Pro
+Cursor editing
+Cursor editing is an included feature in Starter	Cursor editing is an included feature in Essentials	Cursor editing is an included feature in Create	Cursor editing is an included feature in Pro
+Advanced image editor and markup
+Advanced image editor and markup is an included feature in Starter	Advanced image editor and markup is an included feature in Essentials	Advanced image editor and markup is an included feature in Create	Advanced image editor and markup is an included feature in Pro
+AI-powered redaction
+AI-powered redaction is an included feature in Starter	AI-powered redaction is an included feature in Essentials	AI-powered redaction is an included feature in Create	AI-powered redaction is an included feature in Pro
+AI-powered step capture
+AI-powered step capture is an included feature in Starter	AI-powered step capture is an included feature in Essentials	AI-powered step capture is an included feature in Create	AI-powered step capture is an included feature in Pro
+Grab and edit text
+Grab and edit text is an included feature in Starter	Grab and edit text is an included feature in Essentials	Grab and edit text is an included feature in Create	Grab and edit text is an included feature in Pro
+Video background removal while recording
+Video background removal while recording is an included feature in Starter	Video background removal while recording is an included feature in Essentials	Video background removal while recording is an included feature in Create	Video background removal while recording is an included feature in Pro
+Video from images
+Video from images is an included feature in Starter	Video from images is an included feature in Essentials	Video from images is an included feature in Create	Video from images is an included feature in Pro
+Custom themes
+Custom themes is an included feature in Starter	Custom themes is an included feature in Essentials	Custom themes is an included feature in Create	Custom themes is an included feature in Pro
+Gif maker
+Gif maker is an included feature in Starter	Gif maker is an included feature in Essentials	Gif maker is an included feature in Create	Gif maker is an included feature in Pro
+One click sharing
+One click sharing is an included feature in Starter	One click sharing is an included feature in Essentials	One click sharing is an included feature in Create	One click sharing is an included feature in Pro
+Share link
+25 videos	25 videos	25 videos	Share link is an included feature in Pro
+Screencast Screencast	Starter	Essentials	Create	Pro
+Video title, description, and chapter generation
+Video title, description, and chapter generation is not an included feature in Starter	Video title, description, and chapter generation is not an included feature in Essentials	Video title, description, and chapter generation is not an included feature in Create	Video title, description, and chapter generation is an included feature in Pro
+Transcript generation
+Transcript generation is not an included feature in Starter	Transcript generation is not an included feature in Essentials	Transcript generation is not an included feature in Create	Transcript generation is an included feature in Pro
+Quick sharing with view notification
+25 videos	25 videos	25 videos	Unlimited
+Commenting and reviewing
+25 videos	25 videos	25 videos	Unlimited
+Shared collections
+25 videos	25 videos	25 videos	Unlimited
+Media storage
+12 months	12 months	12 months	Duration of Subscription
+Assets Assets Assets	Starter	Essentials	Create	Pro
+Stock audio & video
+<100	<100	<100	Stock audio & video is an included feature in Pro
+Stock photos & graphics
+<100	<100	<100	Stock photos & graphics is an included feature in Pro
+Image generation (Beta)
+Image generation (Beta) is not an included feature in Starter	Image generation (Beta) is not an included feature in Essentials	Image generation (Beta) is not an included feature in Create	Image generation (Beta) is an included feature in Pro
+Camtasia Online	Starter	Essentials	Create	Pro
+Screen recording
+Screen recording is an included feature in Starter	Screen recording is an included feature in Essentials	Screen recording is an included feature in Create	Screen recording is an included feature in Pro
+Camera recording
+Camera recording is an included feature in Starter	Camera recording is an included feature in Essentials	Camera recording is an included feature in Create	Camera recording is an included feature in Pro
+Audio recording
+Audio recording is an included feature in Starter	Audio recording is an included feature in Essentials	Audio recording is an included feature in Create	Audio recording is an included feature in Pro
+System audio recording
+System audio recording is an included feature in Starter	System audio recording is an included feature in Essentials	System audio recording is an included feature in Create	System audio recording is an included feature in Pro
+Looks - Video Layout Templates
+Looks - Video Layout Templates is an included feature in Starter	Looks - Video Layout Templates is an included feature in Essentials	Looks - Video Layout Templates is an included feature in Create	Looks - Video Layout Templates is an included feature in Pro
+Multi scene video creation
+Multi scene video creation is an included feature in Starter	Multi scene video creation is an included feature in Essentials	Multi scene video creation is an included feature in Create	Multi scene video creation is an included feature in Pro
+Collaborative Workflows
+Collaborative Workflows is an included feature in Starter	Collaborative Workflows is an included feature in Essentials	Collaborative Workflows is an included feature in Create	Collaborative Workflows is an included feature in Pro
+Access Control
+Access Control is an included feature in Starter	Access Control is an included feature in Essentials	Access Control is an included feature in Create	Access Control is an included feature in Pro
+Import Images
+Import Images is an included feature in Starter	Import Images is an included feature in Essentials	Import Images is an included feature in Create	Import Images is an included feature in Pro
+Import MP4s
+Import MP4s is an included feature in Starter	Import MP4s is an included feature in Essentials	Import MP4s is an included feature in Create	Import MP4s is an included feature in Pro
+Download MP4
+Download MP4 is an included feature in Starter	Download MP4 is an included feature in Essentials	Download MP4 is an included feature in Create	Download MP4 is an included feature in Pro
+Share link
+Share link is an included feature in Starter	Share link is an included feature in Essentials	Share link is an included feature in Create	Share link is an included feature in Pro
+Camtasia Editor Compatibility
+Camtasia Editor Compatibility is an included feature in Starter	Camtasia Editor Compatibility is an included feature in Essentials	Camtasia Editor Compatibility is an included feature in Create	Camtasia Editor Compatibility is an included feature in Pro
+Non-destructive trimming
+Non-destructive trimming is an included feature in Starter	Non-destructive trimming is an included feature in Essentials	Non-destructive trimming is an included feature in Create	Non-destructive trimming is an included feature in Pro
+AI video background removal
+AI video background removal is an included feature in Starter	AI video background removal is an included feature in Essentials	AI video background removal is an included feature in Create	AI video background removal is an included feature in Pro
+Dynamic background
+Dynamic background is an included feature in Starter	Dynamic background is an included feature in Essentials	Dynamic background is an included feature in Create	Dynamic background is an included feature in Pro
+Support	Starter	Essentials	Create	Pro
+Support
+Support is an included feature in Starter	Support is an included feature in Essentials	Support is an included feature in Create	Support is an included feature in Pro
+Academy
+Academy is an included feature in Starter	Academy is an included feature in Essentials	Academy is an included feature in Create	Academy is an included feature in Pro
+Certification
+Certification is an included feature in Starter	Certification is an included feature in Essentials	Certification is an included feature in Create	Certification is an included feature in Pro
+Tutorials
+Tutorials is an included feature in Starter	Tutorials is an included feature in Essentials	Tutorials is an included feature in Create	Tutorials is an included feature in Pro
+Webinars
+Webinars is an included feature in Starter	Webinars is an included feature in Essentials	Webinars is an included feature in Create	Webinars is an included feature in Pro
+BUT DON'T TAKE OUR WORD FOR IT
+See what customers are saying
+Portrait of Britt Carter
+    
+I got the free trial of Camtasia at VidSummit and fell in love. Never looked back to Premiere.
+Britt Carter
+Content Creator and Former MrBeast Producer
+Portrait of Terrence Fisher
+    
+Camtasia is the one for you. The assets are great, the software is really easy to use, you should definitely be using it.
+Terrence Fisher
+Musik Space
+Portrait of Amanda Krill
+    
+I have never been so happy about a thing in all my days. Camtasia is the most user friendly program I’ve found for audio and video editing, and the new version works like a dream.
+Amanda Krill
+Author | Strategist | Founder, She Owns
+FAQ
+Still can't find what you need? Contact us and we will help you out.
+Products
+Snagit
+Camtasia
+Assets for Camtasia
+Assets for Snagit
+Screencast
+Audiate
+Jing
+Solutions
+Enterprise
+Support
+Find Software Key
+Tutorials
+Help Center
+Send Feedback
+Email Preferences
+Webinars
+Resources
+Blog
+TechSmith Academy
+Customer Stories
+Press Room
+Partners
+Research
+About
+About Us
+Contact Us
+Careers
+Store
+Find a Reseller
+Online Store FAQ
+Payment Options
+Return Policy
+Privacy
+Trust Center
+Contact
+Sitemap
+© 1995 - 2026, TechSmith Corporation, All Rights Reserved.
+
+English Deutsch Français Español 日本語
+
+Skip to Content
+Return to TechSmith home page
+Product
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Features
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Resources
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+What's New
+Pricing
+Transparent pricing, powerful creation
+Get Camtasia Editor for your whole team.
+Individuals
+Teams & Business
+Education
+Business
+For flexible teams up to 99 users
+$198.00
+per user per year
+Billed yearly
+
+1
+
+No end-user accounts required
+No end-user accounts required tooltip
+Licenses are transferrable
+Licenses are transferrable tooltip
+Discount available for 10+ users
+Discount available for 10+ users tooltip
+Phone and chat support
+Phone and chat support tooltip
+PRODUCTS INCLUDED
+
+Camtasia Editor
+
+Camtasia Snagit
+Enterprise
+For enterprises or large teams
+Custom
+Simple end-user management
+Simple end-user management tooltip
+Flat annual fee covers every user
+Flat annual fee covers every user tooltip
+Locked in pricing for 3 years
+Locked in pricing for 3 years tooltip
+Dedicated success manager
+Dedicated success manager tooltip
+PRODUCTS INCLUDED
+Custom Selection
+Included with all plans
+View System Requirements
+Supports macOs
+MacOS 13+ compatibility
+Supports Windows
+Windows 10 & 11 compatibility
+live chat support
+Live chat support
+money-back guarantee
+14 day money-back guarantee
+Up to 25 videos on Screencast
+Users can privately host up to 25 videos on Screencast, share them, and get timestamped comments and reactions.
+Camtasia AssetsSnagit AssetsStarter Assets
+Access a starter library of royalty-free videos, music, images, and sound effects to enhance your teams projects.
+Camtasia onlineCamtasia Online Access
+Access to the browser-based tool for creating and sharing videos in 1080p, with simple editing and collaboration features.
+Get Camtasia for your Team
+You can get the whole package for your whole team.
+A member of our sales team can create a package designed just for you
+Which license type is best for me?
+From a single license to organization-wide deployment... we support you as your needs grow.
+
+Individual
+Business
+Enterprise
+Licensed per
+named user
+user
+user/organization/site
+Activations per user
+1
+1
+flexible
+Flexible billing
+Flexible licensing
+User and Seat Management
+Individual
+Business
+Enterprise
+No account/sign-in required
+Transferable
+N/A
+Add seats to a subscription
+N/A
+Volume discounts
+(starting at 10 seats)
+N/A
+Add seats self-serve
+Package for deployment
+Support and Training
+Individual
+Business
+Enterprise
+Tutorials, certification, webinars
+Chat, email, knowledgebase support
+Phone support
+Extended version support
+Dedicated success manager
+Security and Compliance
+Individual
+Business
+Enterprise
+Security/privacy review
+Self-serve
+Self-serve
+Assisted
+Custom controls for cloud sharing
+Offline license activation
+Custom legal terms
+BUT DON'T TAKE OUR WORD FOR IT
+See what customers are saying
+Portrait of Britt Carter
+    
+I got the free trial of Camtasia at VidSummit and fell in love. Never looked back to Premiere.
+Britt Carter
+Content Creator and Former MrBeast Producer
+Portrait of Terrence Fisher
+    
+Camtasia is the one for you. The assets are great, the software is really easy to use, you should definitely be using it.
+Terrence Fisher
+Musik Space
+Portrait of Amanda Krill
+    
+I have never been so happy about a thing in all my days. Camtasia is the most user friendly program I’ve found for audio and video editing, and the new version works like a dream.
+Amanda Krill
+Author | Strategist | Founder, She Owns
+FAQ
+A teams & business license can only be used on one machine at a time. Per our EULA, one activation of the business license is assigned per user.
+
+The Business License is slightly different than an Individual License subscription, but both will provide subscription access to the product.
+
+With a Business License:
+- A software key is required to access the product
+- Can be transferred to another user
+- Offline activation is available for Snagit and Camtasia
+- Users are not required to sign in, but it is recommended
+- Additional benefits include phone support and specialized deployment resources
+
+With an Individual License:
+- Users are required to sign in for access to the product
+- Cannot be transferred to another user
+- Offline activation is not available
+- Additional benefits include email and chat support
+
+Your Camtasia subscription license includes tech support. An active subscription grants you access to all our live support channels, including email, live chat, or phone. Chat is available 24 hours on weekdays, and most email tickets receive a response within one business day or sooner. Get started with tech support here.
+
+If, for any reason, the software you receive does not meet your expectations, you may return it to us within 14 days of the date of purchase for a refund of the product price.
+
+Yes. A Camtasia teams & business license can be transferred from one user to another as your team changes.
+
+Still can't find what you need? Contact us and we will help you out.
+Products
+Snagit
+Camtasia
+Assets for Camtasia
+Assets for Snagit
+Screencast
+Audiate
+Jing
+Solutions
+Enterprise
+Support
+Find Software Key
+Tutorials
+Help Center
+Send Feedback
+Email Preferences
+Webinars
+Resources
+Blog
+TechSmith Academy
+Customer Stories
+Press Room
+Partners
+Research
+About
+About Us
+Contact Us
+Careers
+Store
+Find a Reseller
+Online Store FAQ
+Payment Options
+Return Policy
+Privacy
+Trust Center
+Contact
+Sitemap
+© 1995 - 2026, TechSmith Corporation, All Rights Reserved.
+
+English Deutsch Français Español 日本語
+
+Complete your toolkit with Camtasia Audiate
+Add AI-powered audio editing, voice & avatar generation, seamlessly synced with Camtasia Editor.
+Camtasia Audiate Image
+Text-based editing Icon
+Text-based editing
+AI voice generations Icon
+AI voice generations
+AI avatar generation Icon
+AI avatar generation
+Smart scene generations Icon
+Smart scene generations
+AI-powered translations Icon
+AI-powered translations
+Add Camtasia Audiate for 
+$199
+per user per year billed yearly
+No thanks, continue to cart
+
+Skip to Content
+Return to TechSmith home page
+Product
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Features
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Resources
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+What's New
+Pricing
+Discounted pricing for education
+Creation for education should be accessible and affordable.
+Individuals
+Teams & Business
+Education
+Educators
+For teachers, professors, and instructional staff
+$198.00 
+Education discount
+$162.36
+per user per year
+billed yearly
+
+1
+
+Unlocks with software key
+Unlocks with software key tooltip
+No usage limits
+Educators license is transferable
+Educators license is transferable tooltip
+Available to accredited institutions
+Students
+For verified full-time students with ID or email
+$179.88 
+Student discount
+$45.00
+per year
+billed yearly
+No software keys, just sign in
+No software keys, just sign in tooltip
+No usage limits
+Individual license is non-transferable
+Individual license is non-transferable tooltip
+Available in the US, UK, and Canada
+Included with all plans
+View System Requirements
+Supports macOs
+MacOS 13+ compatibility
+Supports Windows
+Windows 10 & 11 compatibility
+live chat support
+Live chat support
+money-back guarantee
+14 day money-back guarantee
+Up to 25 videos on Screencast
+Users can privately host up to 25 videos on Screencast, share them, and get timestamped comments and reactions.
+Camtasia AssetsSnagit AssetsStarter Assets
+Access a starter library of royalty-free videos, music, images, and sound effects to enhance your teams projects.
+Camtasia onlineCamtasia Online Access
+Access to the browser-based tool for creating and sharing videos in 1080p, with simple editing and collaboration features.
+Get Camtasia for your Team
+You can get the whole package for your whole team.
+A member of our sales team can create a package designed just for you
+BUT DON'T TAKE OUR WORD FOR IT
+See what customers are saying
+Portrait of Dennis Roebuck
+    
+I rely on Camtasia for all aspects of my teaching—be it online, in-person, or blended formats. From recording and editing lectures to sharing examples and demonstrations, Camtasia is my go-to tool.
+Dennis Roebuck
+Professor of Computer Science & Information Technology at Delta College
+Portrait of Christine Monnier
+    
+I do a lot of educational videos (lectures, tutorials) and Camtasia has always been my favorite tool because it is both accessible to beginners, but offers a lot of features for more advanced users as well.
+Christine Monnier
+Professor of Sociology at College of DuPage
+Portrait of Todd Blankenbeckler
+    
+Camtasia is the perfect video editing tool for educators. it has the easiest learning curve that allows me to produce professional quality video without the headache of learning products made for the movie industry.
+Todd Blankenbeckler
+Assistant Professor, Technologies at Southwest Tennessee Community College
+FAQ
+A business license can only be used on one machine at a time. Per our EULA, one activation of the business license is assigned per user.
+
+Your Camtasia subscription license includes tech support. An active subscription grants you access to all our live support channels, including email, live chat, or phone. Chat is available 24 hours on weekdays, and most email tickets receive a response within one business day or sooner. Get started with tech support here.
+
+If, for any reason, the software you receive does not meet your expectations, you may return it to us within 14 days of the date of purchase for a refund of the product price.
+
+Yes. A Camtasia business license can be transferred from one user to another as your team changes.
+
+Qualified education end users and institutions are eligible to purchase TechSmith products at a reduced price. Education end users are full-time students, faculty, staff and employees of accredited non-profit educational institutions.
+
+Licenses may only be used for teaching, learning, and administrative computing. An education institution or organization cannot use these licenses for any commercial purpose.
+
+Tax-exempt purchases can be made on our online store; the tax-exempt certificate number must be entered at the time of purchase.
+
+Still can't find what you need? Contact us and we will help you out.
+Products
+Snagit
+Camtasia
+Assets for Camtasia
+Assets for Snagit
+Screencast
+Audiate
+Jing
+Solutions
+Enterprise
+Support
+Find Software Key
+Tutorials
+Help Center
+Send Feedback
+Email Preferences
+Webinars
+Resources
+Blog
+TechSmith Academy
+Customer Stories
+Press Room
+Partners
+Research
+About
+About Us
+Contact Us
+Careers
+Store
+Find a Reseller
+Online Store FAQ
+Payment Options
+Return Policy
+Privacy
+Trust Center
+Contact
+Sitemap
+© 1995 - 2026, TechSmith Corporation, All Rights Reserved.
+
+English Deutsch Français Español 日本語
+
+Skip to Content
+Return to TechSmith home page
+Product
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Features
+
+
+
+
+
+
+
+
+
+
+
+
+Resources
+
+
+
+
+
+
+
+
+
+
+
+
+
+What's New
+Pricing
+Buy Snagit Today
+Personal subscriptions are non-transferable.
+Individuals
+Teams and Business
+Education
+Snagit Individual
+Personal subscription
+$39.00
+per year
+billed yearly
+No keys needed, just sign in
+No keys needed, just sign in tooltip
+Non-transferable
+Non-transferable tooltip
+Always up-to-date
+Always up-to-date tooltip
+Included with all plans
+View System Requirements
+Supports macOs
+MacOS 14+ compatibility
+Supports Windows
+Windows 10 & 11 compatibility
+live chat support
+Live chat support
+money-back guarantee
+14 day money-back guarantee
+Up to 25 videos on Screencast
+Privately host up to 25 videos on Screencast and get timestamped comments and reactions.
+Camtasia AssetsSnagit AssetsStarter Assets
+Access a starter library of royalty-free videos, music, images, and sound effects to enhance your projects.
+Camtasia onlineCamtasia Online Access
+Access to the browser-based tool for creating and sharing videos in 1080p, with simple editing and collaboration features.
+Get Camtasia for your Team
+You can get the whole package for your whole team
+A member of our sales team can create a package designed just for you.
+BUT DON'T TAKE OUR WORD FOR IT
+See what customers are saying
+Portrait of Michal Erben
+    
+I use Snagit every day and find it super easy and intuitive to get things done. I don't have to fight with things; they just work.
+Michal Erben
+Site Manager
+Portrait of Kelly K.
+    
+Snagit is one of my can't-do-without tools. It saves me hours each week. I love that I can grab screenshots, scrolling screenshots, and short videos quickly, with lots of customization and editing options built in.
+Kelly K.
+Marketer
+Portrait of John MacDonald
+    
+Snagit is more than just a screen capture tool – it's a comprehensive productivity booster.
+John MacDonald
+SEO & Internet Marketing | Mac Productions Ltd
+Products
+Snagit
+Camtasia
+Assets for Camtasia
+Assets for Snagit
+Screencast
+Audiate
+Jing
+Solutions
+Enterprise
+Support
+Find Software Key
+Tutorials
+Help Center
+Send Feedback
+Email Preferences
+Webinars
+Resources
+Blog
+TechSmith Academy
+Customer Stories
+Press Room
+Partners
+Research
+About
+About Us
+Contact Us
+Careers
+Store
+Find a Reseller
+Online Store FAQ
+Payment Options
+Return Policy
+Privacy
+Trust Center
+Contact
+Sitemap
+© 1995 - 2026, TechSmith Corporation, All Rights Reserved.
+
+English Deutsch Français Español 日本語
+
+Skip to Content
+Return to TechSmith home page
+Product
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Features
+
+
+
+
+
+
+
+
+
+
+
+
+Resources
+
+
+
+
+
+
+
+
+
+
+
+
+
+What's New
+Pricing
+Transparent pricing, powerful creation
+Get Snagit for your whole team.
+Individuals
+Teams and Business
+Education
+Business
+For flexible teams and midsize companies
+$48.00
+per user per year
+billed yearly
+
+1
+
+No end-user accounts required
+No end-user accounts required tooltip
+Licenses are transferrable
+Licenses are transferrable tooltip
+Discount available for 10+ users
+Discount available for 10+ users tooltip
+Phone and chat support
+Phone and chat support tooltip
+Enterprise
+For enterprises or large teams
+Custom
+Simple end-user management
+Simple end-user management tooltip
+Flat annual fee covers every user
+Flat annual fee covers every user tooltip
+Locked in pricing for 3 years
+Locked in pricing for 3 years tooltip
+Dedicated success manager
+Dedicated success manager tooltip
+Included with all plans
+View System Requirements
+Supports macOs
+MacOS 14+ compatibility
+Supports Windows
+Windows 10 & 11 compatibility
+live chat support
+Live chat support
+money-back guarantee
+14 day money-back guarantee
+Up to 25 videos on Screencast
+Users can privately host up to 25 videos on Screencast, share them, and get timestamped comments and reactions.
+Camtasia AssetsSnagit AssetsStarter Assets
+Access a starter library of royalty-free videos, music, images, and sound effects to enhance your teams projects.
+Camtasia onlineCamtasia Online Access
+Access to the browser-based tool for creating and sharing videos in 1080p, with simple editing and collaboration features.
+Get Snagit for your Team
+You can get the whole package for your whole team.
+A member of our sales team can create a package designed just for you
+Which license type is best for me?
+From a single license to organization-wide deployment, we support you as your needs grow.
+
+Individual
+Business
+Enterprise
+Licensed per
+named user
+user
+user/organization/site
+Activations per user
+1
+1
+flexible
+Flexible billing
+Flexible licensing
+User and Seat Management
+Individual
+Business
+Enterprise
+No account/sign-in required
+Transferable
+N/A
+Add seats to a subscription
+N/A
+Volume discounts
+(starting at 10 seats)
+N/A
+Add seats self-serve
+Package for deployment
+Support and Training
+Individual
+Business
+Enterprise
+Tutorials, certification, webinars
+Chat, email, knowledgebase support
+Phone support
+Extended version support
+Dedicated success manager
+Security and Compliance
+Individual
+Business
+Enterprise
+Security/privacy review
+Self-serve
+Self-serve
+Assisted
+Custom controls for cloud sharing
+Offline license activation
+Custom legal terms
+BUT DON'T TAKE OUR WORD FOR IT
+See what customers are saying
+Portrait of Michal Erben
+    
+I use Snagit every day and find it super easy and intuitive to get things done. I don't have to fight with things; they just work.
+Michal Erben
+Site Manager
+Portrait of Kelly K.
+    
+Snagit is one of my can't-do-without tools. It saves me hours each week. I love that I can grab screenshots, scrolling screenshots, and short videos quickly, with lots of customization and editing options built in.
+Kelly K.
+Marketer
+Portrait of John MacDonald
+    
+Snagit is more than just a screen capture tool – it's a comprehensive productivity booster.
+John MacDonald
+SEO & Internet Marketing | Mac Productions Ltd
+Products
+Snagit
+Camtasia
+Assets for Camtasia
+Assets for Snagit
+Screencast
+Audiate
+Jing
+Solutions
+Enterprise
+Support
+Find Software Key
+Tutorials
+Help Center
+Send Feedback
+Email Preferences
+Webinars
+Resources
+Blog
+TechSmith Academy
+Customer Stories
+Press Room
+Partners
+Research
+About
+About Us
+Contact Us
+Careers
+Store
+Find a Reseller
+Online Store FAQ
+Payment Options
+Return Policy
+Privacy
+Trust Center
+Contact
+Sitemap
+© 1995 - 2026, TechSmith Corporation, All Rights Reserved.
+
+English Deutsch Français Español 日本語
+
+Skip to Content
+Return to TechSmith home page
+Product
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Features
+
+
+
+
+
+
+
+
+
+
+
+
+Resources
+
+
+
+
+
+
+
+
+
+
+
+
+
+What's New
+Pricing
+Discounted pricing for education
+Tools for education should be accessible and affordable.
+Individuals
+Teams and Business
+Education
+Educators
+For teachers, professors, and instructional staff
+$48.00 
+Education discount
+$39.36
+per user per year
+billed yearly
+
+1
+
+Unlocks with software key
+Unlocks with software key tooltip
+No usage limits
+Educators license is transferable
+Educators license is transferable tooltip
+Available to accredited institutions
+Students
+For verified full-time students with ID or email
+$39.00 
+Student discount
+$20.00
+per year
+billed yearly
+No software keys, just sign in
+No software keys, just sign in tooltip
+No usage limits
+Individual license is non-transferable
+Individual license is non-transferable tooltip
+Available in the US, UK, and Canada
+Included with all plans
+View System Requirements
+Supports macOs
+MacOS 14+ compatibility
+Supports Windows
+Windows 10 & 11 compatibility
+live chat support
+Live chat support
+money-back guarantee
+14 day money-back guarantee
+Up to 25 videos on Screencast
+Users can privately host up to 25 videos on Screencast, share them, and get timestamped comments and reactions.
+Camtasia AssetsSnagit AssetsStarter Assets
+Access a starter library of royalty-free videos, music, images, and sound effects to enhance your teams projects.
+Camtasia onlineCamtasia Online Access
+Access to the browser-based tool for creating and sharing videos in 1080p, with simple editing and collaboration features.
+Get Snagit for your Team
+You can get the whole package for your whole team.
+A member of our sales team can create a package designed just for you
+BUT DON'T TAKE OUR WORD FOR IT
+See what customers are saying
+Portrait of Michal Erben
+    
+I use Snagit every day and find it super easy and intuitive to get things done. I don't have to fight with things; they just work.
+Michal Erben
+Site Manager
+Portrait of Kelly K.
+    
+Snagit is one of my can't-do-without tools. It saves me hours each week. I love that I can grab screenshots, scrolling screenshots, and short videos quickly, with lots of customization and editing options built in.
+Kelly K.
+Marketer
+Portrait of John MacDonald
+    
+Snagit is more than just a screen capture tool – it's a comprehensive productivity booster.
+John MacDonald
+SEO & Internet Marketing | Mac Productions Ltd
+Products
+Snagit
+Camtasia
+Assets for Camtasia
+Assets for Snagit
+Screencast
+Audiate
+Jing
+Solutions
+Enterprise
+Support
+Find Software Key
+Tutorials
+Help Center
+Send Feedback
+Email Preferences
+Webinars
+Resources
+Blog
+TechSmith Academy
+Customer Stories
+Press Room
+Partners
+Research
+About
+About Us
+Contact Us
+Careers
+Store
+Find a Reseller
+Online Store FAQ
+Payment Options
+Return Policy
+Privacy
+Trust Center
+Contact
+Sitemap
+© 1995 - 2026, TechSmith Corporation, All Rights Reserved.
+
+English Deutsch Français Español 日本語
+
