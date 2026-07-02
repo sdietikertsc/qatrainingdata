@@ -6662,3 +6662,845 @@ Privacy Trust Center Contact Sitemap
 © 1995 - 2026, TechSmith Corporation, All Rights Reserved.
 
 English
+
+
+Skip to content
+Return to TechSmith home page
+Product
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Features
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Resources
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+What's New
+Pricing
+Buy Audiate
+Download Audiate
+Audiate Logo
+CAMTASIA AUDIATE
+Edit training videos 40% faster
+Camtasia Audiate is the generative AI and text-based editing arm of Camtasia. It lets you edit video as fast as you can type. You can buy Audiate on its own or get it with a Camtasia plan, giving you a complete setup to script, narrate, and edit. Best of all? AI usage is unlimited.
+Download Audiate
+Buy Audiate
+Audiate is the AI-powered engine for your Camtasia projects
+If you have a Camtasia Subscription or Business License, you already have Audiate’s text-based editing and audio cleanup tools at no extra cost. Just edit your narration like a text document and watch your video update automatically on the Camtasia timeline.
+A split-screen interface showing a Camtasia video project on the left and Audiate text-based editing on the right. In Camtasia, an audio track and a video track with a webcam overlay are visible on the timeline. In Audiate, a transcript is being edited. The image includes a badge stating the feature is included with a Camtasia Editor purchase.
+Trusted by teams at
+
+How to scale your workflow with Audiate
+If you need to keep up with constant product changes or global teams, you can’t afford to start from scratch every time. Higher-tier Camtasia plans offer unlimited generative AI with Audiate. Get full access to AI voices and avatars with no token limits.
+Subscription Required
+Build your script
+Let AI turn your rough knowledge into clear, narrated instructions.
+Camtasia Audiate interface showing AI text generation for a video script titled “Tips for backpacking in Europe,” with editable highlighted text indicating script creation from a blank page.
+Subscription Required
+Add a presenter
+Drop in a digital avatar to give your walkthrough a personal, human touch.
+Camtasia Audiate showing selectable AI avatar presenters including “Angela,” demonstrating how users can add an on-screen virtual presenter to their video.
+Subscription Required
+Choose your voice
+Select a professional ElevenLabs AI voice to deliver a perfect performance every time.
+Camtasia Audiate graphic displaying multiple AI voice options such as “Brittney Friendly” with a cursor selecting a voice to generate a clear narration.
+Subscription Required
+Map out the lesson
+Use Smart Scenes to instantly group your recording into logical, easy-to-edit chapters.
+Camtasia Audiate ui displaying scenes functionality where users can separate and title sections of audio for organization within their project.
+Subscription Required
+Go international
+Reach every learner by translating your message into their native language.
+Camtasia Audiate translation graphic displaying a localized video caption reading “Quickly localize your video content with effortless, accurate translations,” illustrating AI-powered translation.
+Audio features
+Everything you need for a perfect voiceover
+Good training starts with clear sound. As the dedicated audio editing arm of Camtasia, Audiate gives you all the tools of a professional sound engineer in a simple, text-based interface.
+
+
+Audio leveling
+Audio leveling
+Keep your voice at a consistent, professional-sounding level throughout your video.
+
+
+
+Professional audio effects
+Professional audio effects
+Use studio-quality effects to easily enhance your voice, remove plosives, and solve common audio issues.
+
+
+
+Automatic hesitation detection and removal
+AI-Powered
+Automatic hesitation detection and removal
+AI detection and removal of hesitations and “ums” and “uhs” from your voice over for seamless, professional narration.
+
+
+
+AI background noise removal
+AI-Powered
+AI background noise removal
+Remove unwanted background noise from your audio recordings with one click to enhance your audio quality.
+
+
+
+Audio transcription
+AI-Powered
+Audio transcription
+Turn your audio into text in multiple languages and add captions to your video for increased accessibility.
+
+
+
+
+AI text-based video editing
+AI-Powered
+AI text-based video editing
+AI transcription of any video and edit it just like text.
+
+
+AI voices
+AI-Powered
+AI voices
+Lifelike AI-generated voice over narration for your videos.
+
+
+
+AI translation
+AI-Powered
+AI translation
+Translate your audio and transcription to any of 7 languages and 9 dialects.
+
+
+
+Five-star reviews
+Why top trainers choose Audiate
+When you’re the go-to person for information, the requests for training never stop. Professionals choose Audiate to keep up with demand without burning out.
+Tim Dickey
+“Audiate allows me the flexibility to record myself and edit recording or start with a script and have a digital avatar deliver my message.”
+Tim Dickey
+Consultant
+Brian Sapp
+“I’m able to create a high-quality-sounding video with minimal effort. If I need to change the text, it’s as easy as changing the text and the sound flows naturally. The organization is still looking on campus for Ava because she sounds like a real person.”
+Brian Sapp
+Change Manager
+Debbie Chaffee
+“I dislike my voice and find myself stammering frequently, so Audiate helps me effortlessly convert my script into a more professional voice.”
+Debbie Chaffee
+Training Specialist
+Get started with Camtasia Audiate
+Get started with the text-based editing features already included with Camtasia Editor, or upgrade to get more out of Audiate.
+Download Audiate
+Buy Audiate
+Camtasia Audiate Interface
+Frequently asked questions
+Still can’t find what you need? Contact us and we’ll help you out.
+
+What is Audiate in Camtasia?
+
+
+
+Is Audiate now a part of Camtasia?
+
+
+
+Does Audiate replace the Camtasia Editor?
+
+I have Camtasia Editor already, do I need to purchase Audiate?
+
+
+
+
+Do I need a specific plan to use Audiate’s text-based editing features?
+
+What is text-based editing exactly?
+
+Why don’t I see text-based editing or audio cleanup tools in my Camtasia project?
+
+Can I use AI to narrate my videos?
+
+
+
+How do I get access to Audiates’ AI avatars, narration, and translation features?
+
+
+What languages are supported for AI-powered transcription in Audiate?
+
+How does the “unlimited AI” work?
+
+What file formats does Audiate support?
+
+
+
+
+Do you offer bulk discounts of Audiate for teams and organizations?
+
+Does TechSmith or any of its service providers store my content or use it to train AI models?
+Products
+Snagit
+Camtasia
+Assets for Camtasia
+Assets for Snagit
+Screencast
+Audiate
+Jing
+Solutions
+Employee Training
+Customer Education
+Higher Education
+Enterprise
+Screen Recorders
+Support
+Find Software Key
+Tutorials
+Help Center
+Send Feedback
+Email Preferences
+Webinars
+Resources
+Blog
+TechSmith Academy
+Customer Stories
+Press Room
+Partners
+Research
+About
+About Us
+Contact Us
+Careers
+Store
+Find a Reseller
+Online Store FAQ
+Payment Options
+Return Policy
+Privacy Trust Center Contact Sitemap
+© 1995 - 2026, TechSmith Corporation, All Rights Reserved.
+
+English
+Deutsch
+Français
+Español
+日本語
+
+Skip to content
+Return to TechSmith home page
+Product
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Features
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Resources
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+What's New
+Pricing
+Try it Free
+Buy Now
+Asynchronous communication made easy with Screencast
+Easily share the content you create in Snagit and Camtasia with Screencast, a cloud-based solution for collaboration and feedback.
+Buy Now
+AI-assisted
+Let AI create titles, descriptions, and captions of your content.
+Share with anyone
+Allow access to anyone with the link or protect with an access phrase.
+Collaboration
+Foster ideas and creativity with comment threads, emoji reactions, and annotations.
+Notification preferences
+Never miss a beat with customizable notifications.
+Review and collaborate on videos
+Share interactive videos from Camtasia to Screencast for easy viewing, commenting, and auto-transcription.
+Share to Screencast in Camtasia
+Share and comment on screenshots and video messages
+Record async video messages with Snagit, edit with easy-to-use tools, and share out your recordings to anyone, anywhere with Screencast.
+
+Collaborate on projects
+Ask questions, provide feedback, and make decisions without adding another meeting to your calendar.
+
+
+Conversations and comments
+Individualized comment threads, emoji reactions, and time-stamped annotations make working together on new ideas using video messages simple.
+
+Collections
+Keep group projects on track with shareable collections your team can contribute to.
+
+Screencast allows you to collaborate with your team on projects.
+Let AI do the work
+Work smarter, not harder, by leveraging AI* with Screencast Pro.
+
+
+Titles and descriptions
+Save precious time and stay effortlessly organized with AI-generated titles and descriptions.*
+
+Captions
+Make your videos more accessible and easy-to-follow with AI-generated captions.*
+
+*Only available in English.
+
+Let AI do the work with generative title, description and sections.
+Effortless
+Easily share the images and videos you create in Snagit and Camtasia.
+Asynchronous
+Share your asynchronous visuals, no matter time zones and busy schedules.
+Manageable
+Password-protect videos, permit access case-by-case, and control comments.
+Collaborative
+Discuss projects with your team using comments and reactions.
+Get Screencast Today
+An essential tool for your Snagit and Camtasia creations. Share with anyone, anywhere, even if they don’t use TechSmith products.
+
+Free Account
+ 
+ 
+Free
+No credit card required
+Try it for Free
+Share unlimited* screenshots and up to 25 videos.
+Pro Yearly
+ 
+ 
+$99.99
+/ year
+Billed Yearly
+Buy Now
+Share unlimited* screenshots and videos.
+Plus access to the AI-assisted features.
+Pro Monthly
+ 
+ 
+$9.99
+/ month
+Billed Monthly
+Buy Now
+Share unlimited* screenshots and videos.
+Plus access to the AI-assisted features.
+Comparison of Screencast Free vs. Screencast Pro Features
+Features	Free	Pro
+Video Storage	Up to 25 videos	Unlimited*
+Image Storage	Unlimited*	Unlimited*
+Storage time	12 months	Duration of subscription
+Comments, reactions, and collections	Comments, reactions, and collections: included in free	Comments, reactions, and collections: included in pro
+No log in required for viewers	No log in required for viewers: included in free	No log in required for viewers: included in pro
+Access phrase protected media (optional)	Access phrase protected media (optional): included in free	Access phrase protected media (optional): included in pro
+Organize content into Collections	Organize content into Collections: included in free	Organize content into Collections: included in pro
+AI-generated captions	AI-generated captions: not included in free	AI-generated captions: included in pro
+AI-generated video titles and descriptions	AI-generated video titles and descriptions: not included in free	AI-generated video titles and descriptions: included in pro
+AI-generated video chapters	AI-generated video chapters: not included in free	AI-generated video chapters: included in pro
+Custom logo	Custom logos: not included in free	Custom logo: included in pro
+Technical support	Technical support: not included in free	Technical support: included in pro
+*Subject to the Terms of Service
+
+Products
+Snagit
+Camtasia
+Assets for Camtasia
+Assets for Snagit
+Screencast
+Audiate
+Jing
+Solutions
+Employee Training
+Customer Education
+Higher Education
+Enterprise
+Screen Recorders
+Support
+Find Software Key
+Tutorials
+Help Center
+Send Feedback
+Email Preferences
+Webinars
+Resources
+Blog
+TechSmith Academy
+Customer Stories
+Press Room
+Partners
+Research
+About
+About Us
+Contact Us
+Careers
+Store
+Find a Reseller
+Online Store FAQ
+Payment Options
+Return Policy
+Privacy Trust Center Contact Sitemap
+© 1995 - 2026, TechSmith Corporation, All Rights Reserved.
+
+English
+Deutsch
+Français
+Español
+日本語
+
+Skip to content
+Products
+
+
+
+
+
+
+
+
+Solutions
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Resources
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+
+
+
+
+
+
+
+Pricing
+Free online screen recorder with audio
+Camtasia online makes it easy to record, edit, and share high-quality screen recordings. Completely free and no watermark.
+
+
+Start Recording Now
+Looking for a full non-linear editor? Try the Camtasia Editor.
+
+Web-based screen recorder features
+Easily create training videos and tutorials with one tool. Record your computer screen, webcam, and audio—all at the same time.
+
+Webcam and Screen Recorder Icon
+Screen recording
+Record your full screen, or a specific window or browser tab at 1080p.
+
+Webcam recording
+Include your camera video for more engaging content.
+
+Audio recording
+Record system sounds, microphone input, or both at the same time.
+Custom looks Icon
+Custom looks
+Use templates to give your recordings a professional look.
+Start Recording Now
+How to record your screen online for free
+No downloads, no setup—just launch and start recording from your browser.
+Step 1: Select what you want to record
+Choose your computer screen, webcam, and audio settings.
+
+Step 2: Customize your layout
+Apply a custom look to arrangge your screen and webcam with a professsional design.
+
+Step 3: Collaborate and share
+Instantly share your video with a link or invite your team to collaborate.
+
+Online video creation for anyone
+No matter your role, our web-based screen recorder adapts to your workflow–no downloads required.
+Teams & Business
+Collaborate without hassle
+Record product demos, presentations, or feedback videos, then share them instantly. Team members can add their own recordings for seamless collaboration.
+Educators & Trainers
+Create engaging lessons
+Easily record tutorials and training materials to share with students or team members.
+Marketing & Sales
+Record demos that sell
+Create-high quality product demos and walkthroughs, and share them instantly to boost engagement and conversions.
+Camtasia
+Seamless integration with the Camtasia Editor
+Start recording online, then take your videos to the next level with Camtasia’s powerful video editor.
+Download for Free
+TechSmith Blog
+TechSmith is a leader in visual communication
+View All Blogs
+
+AI-Powered
+Screen Capture for Better Knowledge Sharing at Work
+
+AI-Powered
+The 10 Best Screen Recorders
+
+AI-Powered
+Benefits of Screen Capture for Better Team Collaboration
+
+AI-Powered
+How to Record Yourself Presenting a Deck
+Frequently asked questions
+
+
+
+Will there be a watermark on my recordings?
+No, you can capture and save videos with Camtasia online without watermarks.
+
+How do I share my screen recordings?
+Once you finish recording, share a link instantly via Screencast. Viewers can leave comments and reactions, or you can invite them to collaborate on your video. You can also download the project file to continue editing in Camtasia Editor.
+
+Is there a recording time limit?
+Yes, recordings are limited to 5 minutes per scene, but you can create unlimited scenes in one video.
+
+Can I edit my recordings?
+Camtasia online lets you apply Custom Looks to give your recording a polished appearance. For full editing control, export your video to the desktop app to trim clips, add effects, and apply transitions.
+
+How do I record my screen?
+Using our free screen recording software is simple. Just click “New Project,” choose your recording mode, and begin capturing your screen. 
+
+What screen recorder should I use?
+The best screen recorder depends on your needs. For a free online screen capture tool with no downloads, try Camtasia online. For advanced editing, you can send your recordings to the Camtasia Editor.
+
+Why does my screen recording have no sound?
+If your video recording has no sound, check that you’ve selected the screen and chosen the correct audio source. On Windows, Camtasia online captures system audio only when recording a browser tab or the entire screen. On Mac, Camtasia online captures system audio only when recording a browser tab.
+
+Which screen recorder is totally free?
+Our web-based screen capture tool is 100% free, with no time limits on recordings. You can record, save, and share videos without restrictions.
+
+Which screen recorder is safe?
+Our screen capture tool runs entirely in your browser, meaning there’s no need to download software that could contain malware. Your recordings stay private and secure.
+
+What screen recorder can record Netflix?
+Most screen recorder apps prevent recording Netflix and other streaming services because of copyright protections. Our tool helps you record videos for personal and professional use, including tutorials, presentations, and demos.
+Still can’t find what you need? Contact us and we’ll help you out.
+Products
+Snagit
+Camtasia
+Assets for Camtasia
+Assets for Snagit
+Screencast
+Audiate
+Jing
+Solutions
+Employee Training
+Customer Education
+Higher Education
+Enterprise
+Screen Recorders
+Support
+Find Software Key
+Tutorials
+Help Center
+Send Feedback
+Email Preferences
+Webinars
+Resources
+Blog
+TechSmith Academy
+Customer Stories
+Press Room
+Partners
+Research
+About
+About Us
+Contact Us
+Careers
+Store
+Find a Reseller
+Online Store FAQ
+Payment Options
+Return Policy
+Privacy Trust Center Contact Sitemap
+© 1995 - 2026, TechSmith Corporation, All Rights Reserved.
+
+English
+Deutsch
+Français
+Español
+日本語
+
+Skip to content
+Return to TechSmith home page
+Product
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Features
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Resources
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+What's New
+Pricing
+Compare Plans
+
+Camtasia Assets Icon Logo
+Camtasia assets
+Create a More Compelling Story
+Millions of top-quality, royalty-free video, audio and image assets, plus customizable templates, titles and lower-thirds to push your video to new heights.
+Browse Assets
+Buy Assets
+POWERED BY
+
+Shutterstock Logo
+RIGHT WHERE YOU NEED IT
+Find and use assets right in Camtasia
+Access your dream library without leaving the Camtasia editor.
+
+Millions of choices
+Unleash your creativity with our huge collection of videos, sounds, and images. The only boundary is your imagination!
+No limits
+Skip the hassle! Camtasia Assets don’t require you to use and keep track of credits, and you’ll never need a third-party plugin.
+Terms that work for you
+These royalty-free assets are yours to use on any Camtasia project. Use as many as you like, as often as you need to.
+No hidden costs
+Avoid sticker shock! With Camtasia Assets, you never have to worry about unforeseen expenses or surprise charges.
+QUALITY AND QUANTITY
+Every kind of asset for every kind of video
+Endless variety, incredible quality, and easily searchable. Find exactly what you need.
+
+Videos and motion graphics
+Videos and motion graphics up to 4K at 60fps, as well as loopable clips, and motion backgrounds.
+
+Images and icons
+Find just the right images for your videos with millions of photos, graphics, and icons. Or, create your own with AI image generation.
+
+Music and sound effects
+Bring life to your videos with high-fidelity music for every mood, as well as movie-quality sound effects.
+
+Templates and lower-thirds
+Get a jumpstart on video creation with totally customizable templates, titles, and lower-thirds.
+level up your creation experience
+Add Camtasia Assets
+Upgrade your toolkit and start creating powerful content with no limits today.
+Camtasia Assets Icon Logo
+Camtasia Assets
+ 
+ 
+$199.99
+/ year
+Billed yearly
+Get Camtasia Assets
+Assets for Camtasia Subscription includes:
+100M+ premium video, audio, and image assets
+Customizable templates, titles, and lower thirds to elevate your video
+Compare All Camtasia Plans
+Products
+Snagit
+Camtasia
+Assets for Camtasia
+Assets for Snagit
+Screencast
+Audiate
+Jing
+Solutions
+Employee Training
+Customer Education
+Higher Education
+Enterprise
+Screen Recorders
+Support
+Find Software Key
+Tutorials
+Help Center
+Send Feedback
+Email Preferences
+Webinars
+Resources
+Blog
+TechSmith Academy
+Customer Stories
+Press Room
+Partners
+Research
+About
+About Us
+Contact Us
+Careers
+Store
+Find a Reseller
+Online Store FAQ
+Payment Options
+Return Policy
+Privacy Trust Center Contact Sitemap
+© 1995 - 2026, TechSmith Corporation, All Rights Reserved.
+
+English
+Deutsch
+Français
+Español
+日本語
